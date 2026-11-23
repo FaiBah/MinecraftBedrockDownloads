@@ -6,23 +6,23 @@
 
 ## 🟢 Release
 
-### `26.62`
+### `26.66`
 
 > 📦 **Xbox+servers, no music**  
-> **Size:** `361.28 MB (378,825,233 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/06-11-2026/minecraft-26-62.apk)
+> **Size:** `361.30 MB (378,849,809 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66.apk)
 
 > 📦 **Xbox+servers, +music**  
-> **Size:** `678.64 MB (711,609,591 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/06-11-2026/minecraft-26-62-music.apk)
+> **Size:** `1.21 GB (1,302,933,848 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66-music.apk)
 
 > 📦 **armv7a. Xbox+servers, no music**  
-> **Size:** `361.28 MB (378,825,233 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/06-11-2026/minecraft-26-62-v7a.apk)
+> **Size:** `361.30 MB (378,849,809 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66-armeabi-v7a.apk)
 
 > 📦 **armv7a. Xbox+servers, +music**  
-> **Size:** `678.64 MB (711,609,591 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/06-11-2026/minecraft-26-62-v7a-music.apk)
+> **Size:** `678.67 MB (711,634,167 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66-armeabi-v7a-music.apk)
 
 ---
 
