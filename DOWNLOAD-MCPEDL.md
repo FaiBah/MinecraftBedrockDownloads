@@ -9,8 +9,8 @@
 ### `26.66`
 
 > 📦 **Xbox+servers, no music**  
-> **Size:** `361.30 MB (378,849,809 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66.apk)
+> **Size:** `449.71 MB (471,558,510 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/27-11-2026/minecraft-26-66.apk)
 
 > 📦 **Xbox+servers, +music**  
 > **Size:** `1.21 GB (1,302,933,848 bytes)`  

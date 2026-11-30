@@ -5,8 +5,8 @@
     "files": [
       {
         "name": "Xbox+servers, no music",
-        "url": "https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66.apk",
-        "size": 378849809,
+        "url": "https://file.mcpedl.org/uploads_files/27-11-2026/minecraft-26-66.apk",
+        "size": 471558510,
         "status": "ok",
         "http_status": 206
       },
@@ -15,7 +15,7 @@
         "url": "https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66-music.apk",
         "size": 1302933848,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "armv7a. Xbox+servers, no music",
@@ -29,7 +29,7 @@
         "url": "https://file.mcpedl.org/uploads_files/19-11-2026/minecraft-26-66-armeabi-v7a-music.apk",
         "size": 711634167,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       }
     ]
   },
@@ -48,7 +48,7 @@
         "url": "https://file.mcpedl.org/uploads_files/17-11-2026/minecraft-26-70-26-music.apk",
         "size": 722809912,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "armv7a. Xbox+servers, no music",
@@ -62,7 +62,7 @@
         "url": "https://file.mcpedl.org/uploads_files/17-11-2026/minecraft-26-70-26-armeabi-v7a-music.apk",
         "size": 722809912,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       }
     ]
   }
