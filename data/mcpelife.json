@@ -8,42 +8,42 @@
         "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-arm64-v8a.apk",
         "size": 1063802253,
         "status": "ok",
-        "http_status": 206
+        "http_status": 200
       },
       {
         "name": "Arm64-v8a - Without music",
         "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-arm64-v8a-compressed.apk",
         "size": 718932331,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Clone for Arm64-v8a",
         "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-arm64-v8a-clone.apk",
         "size": 1063794061,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Clone for Arm64-v8 - Without music",
         "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-arm64-v8a-clone-compressed.apk",
         "size": 718924139,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Armeabi-v7a",
         "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-armeabi-v7a.apk",
         "size": 1052874067,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Armeabi-v7a - Without music",
         "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-armeabi-v7a-compressed.apk",
         "size": 708004145,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Clone for Armeabi-v7a",
@@ -64,73 +64,73 @@
         "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-x86_64.apk",
         "size": 1089803471,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       }
     ]
   },
   "beta": {
-    "version": "26.70.26",
+    "version": "27.0.20",
     "files": [
       {
         "name": "Arm64-v8a",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-arm64-v8a.apk",
-        "size": 1062305035,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-arm64-v8a.apk",
+        "size": 925141376,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Arm64-v8a - Without music",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-arm64-v8a-compressed.apk",
-        "size": 715796588,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-arm64-v8a-compressed.apk",
+        "size": 578632929,
         "status": "ok",
         "http_status": 200
       },
       {
         "name": "Clone for Arm64-v8a",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-arm64-v8a-clone.apk",
-        "size": 1062300939,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-arm64-v8a-clone.apk",
+        "size": 925137280,
         "status": "ok",
         "http_status": 200
       },
       {
         "name": "Clone for Arm64-v8 - Without music",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-arm64-v8a-clone-compressed.apk",
-        "size": 715792492,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-arm64-v8a-clone-compressed.apk",
+        "size": 578628833,
         "status": "ok",
         "http_status": 200
       },
       {
         "name": "Armeabi-v7a",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-armeabi-v7a.apk",
-        "size": 1052687633,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-armeabi-v7a.apk",
+        "size": 914905478,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Armeabi-v7a - Without music",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-armeabi-v7a-compressed.apk",
-        "size": 706179186,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-armeabi-v7a-compressed.apk",
+        "size": 568397031,
         "status": "ok",
         "http_status": 200
       },
       {
         "name": "Clone for Armeabi-v7a",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-armeabi-v7a-clone.apk",
-        "size": 1052679441,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-armeabi-v7a-clone.apk",
+        "size": 914901382,
         "status": "ok",
         "http_status": 200
       },
       {
         "name": "Clone for Armeabi-v7a - Without music",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-armeabi-v7a-clone-compressed.apk",
-        "size": 706170994,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-armeabi-v7a-clone-compressed.apk",
+        "size": 568392935,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "x86_64",
-        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-26/minecraft-1.26.70.26-x86_64.apk",
-        "size": 1092357194,
+        "url": "https://dl.minecraftandroid.net/minecraft-pe/1-27-0-20/minecraft-1.27.0.20-x86_64.apk",
+        "size": 954710207,
         "status": "ok",
         "http_status": 200
       }

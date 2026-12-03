@@ -28,23 +28,15 @@
 
 ## 🔵 Beta
 
-### `26.70.26`
+### `27.0.20`
 
 > 📦 **Xbox+servers, no music**  
-> **Size:** `370.41 MB (388,399,317 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/17-11-2026/minecraft-26-70-26.apk)
+> **Size:** `348.44 MB (365,370,437 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/02-12-2026/minecraft-27-0-20.apk)
 
 > 📦 **Xbox+servers, +music**  
-> **Size:** `689.33 MB (722,809,912 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/17-11-2026/minecraft-26-70-26-music.apk)
-
-> 📦 **armv7a. Xbox+servers, no music**  
-> **Size:** `370.41 MB (388,399,317 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/17-11-2026/minecraft-26-70-26-armeabi-v7a.apk)
-
-> 📦 **armv7a. Xbox+servers, +music**  
-> **Size:** `689.33 MB (722,809,912 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/17-11-2026/minecraft-26-70-26-armeabi-v7a-music.apk)
+> **Size:** `667.46 MB (699,887,528 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/02-12-2026/minecraft-27-0-20-music.apk)
 
 ---
 
