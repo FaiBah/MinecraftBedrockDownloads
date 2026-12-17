@@ -6,43 +6,43 @@
 
 ## 🟢 Release
 
-### `26.70`
+### `26.71`
 
 > 📦 **Arm64-v8a**  
-> **Size:** `1004.12 MB (1,052,890,996 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-arm64-v8a.apk)
+> **Size:** `1004.52 MB (1,053,317,396 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-arm64-v8a.apk)
 
 > 📦 **Arm64-v8a - Without music**  
-> **Size:** `673.66 MB (706,382,549 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-arm64-v8a-compressed.apk)
+> **Size:** `674.07 MB (706,808,949 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-arm64-v8a-compressed.apk)
 
 > 📦 **Clone for Arm64-v8a**  
-> **Size:** `1004.11 MB (1,052,882,804 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-arm64-v8a-clone.apk)
+> **Size:** `1004.51 MB (1,053,309,204 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-arm64-v8a-clone.apk)
 
 > 📦 **Clone for Arm64-v8 - Without music**  
-> **Size:** `673.65 MB (706,374,357 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-arm64-v8a-clone-compressed.apk)
+> **Size:** `674.06 MB (706,800,757 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-arm64-v8a-clone-compressed.apk)
 
 > 📦 **Armeabi-v7a**  
-> **Size:** `993.57 MB (1,041,835,898 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-armeabi-v7a.apk)
+> **Size:** `993.77 MB (1,042,041,114 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-armeabi-v7a.apk)
 
 > 📦 **Armeabi-v7a - Without music**  
-> **Size:** `663.12 MB (695,327,451 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-armeabi-v7a-compressed.apk)
+> **Size:** `663.31 MB (695,532,667 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-armeabi-v7a-compressed.apk)
 
 > 📦 **Clone for Armeabi-v7a**  
-> **Size:** `993.56 MB (1,041,827,706 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-armeabi-v7a-clone.apk)
+> **Size:** `993.76 MB (1,042,032,922 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-armeabi-v7a-clone.apk)
 
 > 📦 **Clone for Armeabi-v7a - Without music**  
-> **Size:** `663.11 MB (695,319,259 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-armeabi-v7a-clone-compressed.apk)
+> **Size:** `663.30 MB (695,524,475 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-armeabi-v7a-clone-compressed.apk)
 
 > 📦 **x86_64**  
-> **Size:** `1.01 GB (1,079,719,541 bytes)`  
-> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-x86_64.apk)
+> **Size:** `1.01 GB (1,080,391,763 bytes)`  
+> [⬇️ Download](https://dl.minecraftandroid.net/minecraft-pe/1-26-71-1/minecraft-1.26.71.1-x86_64.apk)
 
 ---
 

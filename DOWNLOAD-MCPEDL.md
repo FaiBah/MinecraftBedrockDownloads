@@ -6,23 +6,15 @@
 
 ## 🟢 Release
 
-### `26.70`
+### `26.71`
 
 > 📦 **Xbox+servers, no music**  
-> **Size:** `448.72 MB (470,518,488 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/10-12-2026/minecraft-26-70.apk)
+> **Size:** `444.45 MB (466,038,197 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/16-12-2026/minecraft-26-71.apk)
 
 > 📦 **Xbox+servers, +music**  
-> **Size:** `680.84 MB (713,916,126 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/08-12-2026/minecraft-26-70-music.apk)
-
-> 📦 **Clone**  
-> **Size:** `361.92 MB (379,501,435 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/08-12-2026/minecraft-26-70-clone.apk)
-
-> 📦 **Clone + music**  
-> **Size:** `680.84 MB (713,916,126 bytes)`  
-> [⬇️ Download](https://file.mcpedl.org/uploads_files/08-12-2026/minecraft-26-70-clone-music.apk)
+> **Size:** `1004.52 MB (1,053,317,396 bytes)`  
+> [⬇️ Download](https://file.mcpedl.org/uploads_files/15-12-2026/minecraft-26-71-music.apk)
 
 ---
 

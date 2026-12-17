@@ -1,33 +1,19 @@
 {
   "source": "mcpedl",
   "release": {
-    "version": "26.70",
+    "version": "26.71",
     "files": [
       {
         "name": "Xbox+servers, no music",
-        "url": "https://file.mcpedl.org/uploads_files/10-12-2026/minecraft-26-70.apk",
-        "size": 470518488,
+        "url": "https://file.mcpedl.org/uploads_files/16-12-2026/minecraft-26-71.apk",
+        "size": 466038197,
         "status": "ok",
         "http_status": 206
       },
       {
         "name": "Xbox+servers, +music",
-        "url": "https://file.mcpedl.org/uploads_files/08-12-2026/minecraft-26-70-music.apk",
-        "size": 713916126,
-        "status": "ok",
-        "http_status": 206
-      },
-      {
-        "name": "Clone",
-        "url": "https://file.mcpedl.org/uploads_files/08-12-2026/minecraft-26-70-clone.apk",
-        "size": 379501435,
-        "status": "ok",
-        "http_status": 206
-      },
-      {
-        "name": "Clone + music",
-        "url": "https://file.mcpedl.org/uploads_files/08-12-2026/minecraft-26-70-clone-music.apk",
-        "size": 713916126,
+        "url": "https://file.mcpedl.org/uploads_files/15-12-2026/minecraft-26-71-music.apk",
+        "size": 1053317396,
         "status": "ok",
         "http_status": 200
       }
