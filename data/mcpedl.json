@@ -12,8 +12,22 @@
       },
       {
         "name": "Xbox+servers, +music",
-        "url": "https://file.mcpedl.org/uploads_files/15-12-2026/minecraft-26-71-music.apk",
-        "size": 1053317396,
+        "url": "https://file.mcpedl.org/uploads_files/17-12-2026/minecraft-26-71-music.apk",
+        "size": 711176318,
+        "status": "ok",
+        "http_status": 200
+      },
+      {
+        "name": "Clone",
+        "url": "https://file.mcpedl.org/uploads_files/17-12-2026/minecraft-26-71-clone.apk",
+        "size": 376761627,
+        "status": "ok",
+        "http_status": 206
+      },
+      {
+        "name": "Clone + music",
+        "url": "https://file.mcpedl.org/uploads_files/17-12-2026/minecraft-26-71-clone-music.apk",
+        "size": 711176318,
         "status": "ok",
         "http_status": 200
       }
