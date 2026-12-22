@@ -14,41 +14,43 @@ SECTIONS = {
 }
 
 
-def size(n):
-    if n is None:
+def size(n) -> str:
+    if isinstance(n, bool) or not isinstance(n, (int, float)) or n < 0:
         return "Unknown"
 
     value = float(n)
     for unit in ("B", "KB", "MB", "GB", "TB"):
         if value < 1024:
-            return f"{value:.2f} {unit} ({n:,} bytes)"
+            return f"{value:.2f} {unit} ({int(n):,} bytes)"
         value /= 1024
 
-    return f"{value:.2f} PB ({n:,} bytes)"
+    return f"{value:.2f} PB ({int(n):,} bytes)"
 
 
-def generate(source):
-    data = json.loads(
-        (ROOT / "data" / f"{source}.json").read_text(encoding="utf-8")
-    )
+def generate(source: str) -> None:
+    data_path = ROOT / "data" / f"{source}.json"
+    try:
+        data = json.loads(data_path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError) as exc:
+        print(f"Skipping {source}: {exc}")
+        return
 
     lines = [
         "# 🎮 Minecraft Downloads",
         "",
         "> Latest **Minecraft Release & Beta** download links.",
         "",
-        "---",
-        "",
     ]
 
     for kind, title in SECTIONS.items():
-        section = data.get(kind, {})
-        files = section.get("files", [])
+        section = data.get(kind) or {}
+        version = (section.get("version") or "").strip() or "Not found"
+        files = section.get("files") or []
 
         lines += [
             f"## {title}",
             "",
-            f"### `{section.get('version') or 'Not found'}`",
+            f"### `{version}`",
             "",
         ]
 
@@ -63,22 +65,25 @@ def generate(source):
                     lines += [
                         f"> 📦 **{name}**  ",
                         f"> **Size:** `{size(file.get('size'))}`  ",
-                        f"> [⬇️ Download]({url})",
+                        f"> [Download](<{url}>)",
                         "",
                     ]
                 else:
+                    error = file.get("error") or (
+                        "Missing download URL"
+                        if file.get("status") == "ok"
+                        else "Unknown error"
+                    )
                     lines += [
                         f"> ⚠️ **{name}**  ",
-                        f"> **Status:** {file.get('error', 'Unknown error')}",
+                        f"> **Status:** {error}",
                         "",
                     ]
-
-        lines += ["---", ""]
 
     lines += [
         "## 🌐 Source",
         "",
-        f"🔗 [{source.upper()}]({SOURCES[source]})",
+        f"[{source.upper()}]({SOURCES[source]})",
         "",
     ]
 
@@ -88,5 +93,6 @@ def generate(source):
     )
 
 
-for source in SOURCES:
-    generate(source)
+if __name__ == "__main__":
+    for source in SOURCES:
+        generate(source)
