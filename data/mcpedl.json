@@ -15,7 +15,7 @@
         "url": "https://file.mcpedl.org/uploads_files/17-12-2026/minecraft-26-71-music.apk",
         "size": 711176318,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Clone",
@@ -41,14 +41,14 @@
         "url": "https://file.mcpedl.org/uploads_files/10-12-2026/minecraft-27-0-22.apk",
         "size": 646818246,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       },
       {
         "name": "Xbox+servers, +music",
         "url": "https://file.mcpedl.org/uploads_files/10-12-2026/minecraft-27-0-22-music.apk",
         "size": 993326693,
         "status": "ok",
-        "http_status": 200
+        "http_status": 206
       }
     ]
   }
