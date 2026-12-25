@@ -4,14 +4,19 @@
 
 ## 📦 Downloads
 
-| Source | Download List | Raw JSON | Official Site |
-| :--- | :--- | :--- | :--- |
-| 🟢 **MCPELIFE** | [View Downloads](DOWNLOAD-MCPELIFE.md) | [View JSON](data/mcpelife.json) | [mcpelife.com](https://mcpelife.com/download/) |
-| 🔵 **MCPEDL** | [View Downloads](DOWNLOAD-MCPEDL.md) | [View JSON](data/mcpedl.json) | [mcpedl.org](https://mcpedl.org/downloading/) |
+### 🟢 MCPELIFE
+- 📥 **Downloads:** [View Downloads](DOWNLOAD-MCPELIFE.md)
+- 📄 **Data:** [Raw JSON](data/mcpelife.json)
+- 🌐 **Website:** [Official Site](https://mcpelife.com/download/)
+
+### 🔵 MCPEDL
+- 📥 **Downloads:** [View Downloads](DOWNLOAD-MCPEDL.md)
+- 📄 **Data:** [Raw JSON](data/mcpedl.json)
+- 🌐 **Website:** [Official Site](https://mcpedl.org/downloading/)
 
 ## ⚠️ Disclaimer
 
-- **No hosted files:** This repository does **not** host, store, modify, or redistribute any APK or game files. It only indexes publicly available metadata and links from external third-party websites.
-- **Not affiliated:** This project is unofficial and is **not** affiliated with, endorsed by, or sponsored by Mojang Studios or Microsoft.
-- **Ownership & use:** Minecraft is a trademark of Mojang AB. Please support the developers by purchasing an official, licensed copy of Minecraft: Bedrock Edition from the Google Play Store or other authorized stores.
-- **Use at your own risk:** External links are provided as-is. We are not responsible for the content, availability, safety, or legality of third-party websites.
+- **No files hosted:** This repository does **not** store or share any APK files—it only lists public links from external websites.
+- **Unofficial project:** Not affiliated with, endorsed by, or connected to Mojang Studios or Microsoft.
+- **Support the game:** Minecraft is a trademark of Mojang AB. Please buy an official copy from the Google Play Store or other authorized stores.
+- **Use at your own risk:** External links belong to third-party sites, and we are not responsible for their content, safety, or availability.
